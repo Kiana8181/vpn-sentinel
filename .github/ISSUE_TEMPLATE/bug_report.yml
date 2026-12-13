@@ -1,0 +1,33 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and chip
+      placeholder: "e.g. macOS 15.1, Apple Silicon"
+    validations:
+      required: true
+  - type: input
+    id: vpn
+    attributes:
+      label: VPN client and protocol
+      placeholder: "e.g. Windscribe (WireGuard), Mullvad, OpenVPN"
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Output of `./run.sh doctor`
+      description: Read-only. Remove anything you would rather not share (it may show your public IP location and app names).
+      render: text
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
